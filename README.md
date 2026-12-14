@@ -32,7 +32,9 @@
 
 ## 哔哩轻小说
 
-### 导入地址（如需一键导入，请从 [Github Pages](https://source.jwyihao.top) 打开本页面，并且需要浏览器支持跳转第三方链接）
+### 导入地址
+
+在阅读 App 的「书源管理」中选择「网络导入」，粘贴下方 GitHub Raw 地址。更新已有书源时，选择覆盖「哔哩轻小说🏷」。请确认链接中包含 `KURISAA/source-j-legado`，以免导入其他版本。
 
 - [GitHub Raw（可能需要翻墙）](yuedu://booksource/importonline?src=https://raw.githubusercontent.com/KURISAA/source-j-legado/main/bilinovel.json)
 ```
