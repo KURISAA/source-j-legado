@@ -34,17 +34,17 @@
 
 ### 导入地址（如需一键导入，请从 [Github Pages](https://source.jwyihao.top) 打开本页面，并且需要浏览器支持跳转第三方链接）
 
-- [GitHub Raw（可能需要翻墙）](yuedu://booksource/importonline?src=https://raw.githubusercontent.com/jiwangyihao/source-j-legado/main/bilinovel.json)
+- [GitHub Raw（可能需要翻墙）](yuedu://booksource/importonline?src=https://raw.githubusercontent.com/KURISAA/source-j-legado/main/bilinovel.json)
 ```
-https://raw.githubusercontent.com/jiwangyihao/source-j-legado/main/bilinovel.json
+https://raw.githubusercontent.com/KURISAA/source-j-legado/main/bilinovel.json
 ```
-- [GitHub Proxy](yuedu://booksource/importonline?src=https://ghp.ci/https://raw.githubusercontent.com/jiwangyihao/source-j-legado/main/bilinovel.json)
+- [GitHub Proxy](yuedu://booksource/importonline?src=https://ghp.ci/https://raw.githubusercontent.com/KURISAA/source-j-legado/main/bilinovel.json)
 ```
-https://ghp.ci/https://raw.githubusercontent.com/jiwangyihao/source-j-legado/main/bilinovel.json
+https://ghp.ci/https://raw.githubusercontent.com/KURISAA/source-j-legado/main/bilinovel.json
 ```
-- [jsDelivr](yuedu://booksource/importonline?src=https://fastly.jsdelivr.net/gh/jiwangyihao/source-j-legado@main/bilinovel.json)
+- [jsDelivr](yuedu://booksource/importonline?src=https://fastly.jsdelivr.net/gh/KURISAA/source-j-legado@main/bilinovel.json)
 ```
-https://fastly.jsdelivr.net/gh/jiwangyihao/source-j-legado@main/bilinovel.json
+https://fastly.jsdelivr.net/gh/KURISAA/source-j-legado@main/bilinovel.json
 ```
 
 ### 其他说明
